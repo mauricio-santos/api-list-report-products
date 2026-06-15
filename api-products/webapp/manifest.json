@@ -16,13 +16,6 @@
       "toolsId": "1a2fefa0-5950-4af3-ab48-7391c02d6920"
     },
     "dataSources": {
-      "API_PRODUCT_ANNO_MDL": {
-        "uri": "/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Annotations(TechnicalName='API_PRODUCT_ANNO_MDL',Version='0001')/$value/",
-        "type": "ODataAnnotation",
-        "settings": {
-          "localUri": "localService/mainService/API_PRODUCT_ANNO_MDL.xml"
-        }
-      },
       "annotation": {
         "type": "ODataAnnotation",
         "uri": "annotations/annotation.xml",
@@ -35,7 +28,6 @@
         "type": "OData",
         "settings": {
           "annotations": [
-            "API_PRODUCT_ANNO_MDL",
             "annotation"
           ],
           "localUri": "localService/mainService/metadata.xml",
