@@ -1,0 +1,32 @@
+{
+  "generationParameters": {
+    "generationDate": "Mon Jun 15 2026 08:01:35 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://s4d.dev:44301/sap/opu/odata/sap/API_PRODUCT_SRV",
+    "appName": "api-products",
+    "appTitle": "API Products List Report",
+    "appDescription": "API Products List Report",
+    "appNamespace": "",
+    "ui5Theme": "sap_fiori_3",
+    "ui5Version": "1.96.6",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.26.0",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "A_Product"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "to_Description"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
