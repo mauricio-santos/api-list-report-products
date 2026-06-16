@@ -28,6 +28,18 @@
                     <Record Type="UI.HeaderInfoType">
                         <PropertyValue Property="TypeName" String="{@i18n>product}"/>
                         <PropertyValue Property="TypeNamePlural" String="{@i18n>products}"/>
+
+                        <PropertyValue Property="Title">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Value" Path="Product"/>
+                            </Record>
+                        </PropertyValue>
+
+                        <PropertyValue Property="Description">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Value" Path="ProductGroup"/>
+                            </Record>
+                        </PropertyValue>
                     </Record>
                 </Annotation>
 
@@ -67,6 +79,122 @@
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="{@i18n>brand}"/>
                             <PropertyValue Property="Value" Path="Brand"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+
+                <Annotation Term="UI.FieldGroup" Qualifier="ProductInfo">
+                    <Record Type="UI.FieldGroupType">
+                        <PropertyValue Property="Data">
+                            <Collection>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>product}"/>
+                                    <PropertyValue Property="Value" Path="Product"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>productGroup}"/>
+                                    <PropertyValue Property="Value" Path="ProductGroup"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>categoryGroup}"/>
+                                    <PropertyValue Property="Value" Path="ItemCategoryGroup"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>productType}"/>
+                                    <PropertyValue Property="Value" Path="ProductType"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <Annotation Term="UI.FieldGroup" Qualifier="ProductMeassures">
+                    <Record Type="UI.FieldGroupType">
+                        <PropertyValue Property="Data">
+                            <Collection>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>grossWeight}"/>
+                                    <PropertyValue Property="Value" Path="GrossWeight"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>netWeight}"/>
+                                    <PropertyValue Property="Value" Path="NetWeight"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>weightUnit}"/>
+                                    <PropertyValue Property="Value" Path="WeightUnit"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>materialVolumen}"/>
+                                    <PropertyValue Property="Value" Path="MaterialVolume"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>volumeUnit}"/>
+                                    <PropertyValue Property="Value" Path="VolumeUnit"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <Annotation Term="UI.FieldGroup" Qualifier="ProductAudit">
+                    <Record Type="UI.FieldGroupType">
+                        <Annotation Term="Common.Label" String="{@i18n>generalInformation}"/>
+                        <PropertyValue Property="Data">
+                            <Collection>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>creationDate}"/>
+                                    <PropertyValue Property="Value" Path="CreationDate"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>createBy}"/>
+                                    <PropertyValue Property="Value" Path="CreatedByUser"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>lastChangeDate}"/>
+                                    <PropertyValue Property="Value" Path="LastChangeDate"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>lastChangeByUser}"/>
+                                    <PropertyValue Property="Value" Path="LastChangedByUser"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <Annotation Term="UI.Facets" >
+                    <Collection>
+                        <Record Type="UI.CollectionFacet">
+                            <PropertyValue Property="Label" String="{@i18n>generalInformation}"/>
+                            <PropertyValue Property="Facets">
+                                <Collection>
+                                    <Record Type="UI.ReferenceFacet">
+                                        <PropertyValue Property="Label" String="{@i18n>productInfo}"/>
+                                        <PropertyValue Property="Target" AnnotationPath="@UI.FieldGroup#ProductInfo"/>
+                                    </Record>
+
+                                    <Record Type="UI.ReferenceFacet">
+                                        <PropertyValue Property="Label" String="{@i18n>productDetails}"/>
+                                        <PropertyValue Property="Target" AnnotationPath="@UI.FieldGroup#ProductMeassures"/>
+                                    </Record>
+
+                                    <Record Type="UI.ReferenceFacet">
+                                        <PropertyValue Property="Label" String="{@i18n>followup}"/>
+                                        <PropertyValue Property="Target" AnnotationPath="@UI.FieldGroup#ProductAudit"/>
+                                    </Record>
+                                </Collection>
+                            </PropertyValue>
                         </Record>
                     </Collection>
                 </Annotation>
