@@ -196,6 +196,84 @@
                                 </Collection>
                             </PropertyValue>
                         </Record>
+
+                        <Record Type="UI.ReferenceFacet">
+                            <PropertyValue Property="Target" AnnotationPath="to_Description/@UI.LineItem"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+
+            <Annotations Target="SAP.A_ProductDescriptionType">
+                
+                <Annotation Term="UI.HeaderInfo" >
+                    <Record Type="UI.HeaderInfoType">
+                        <PropertyValue Property="TypeName" String="{@i18n>productDescription}"/>
+                        <PropertyValue Property="TypeNamePlural" String="{@i18n>productDescriptions}"/>
+
+                        <PropertyValue Property="Title">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Label" String="{@i18n>productName}"/>
+                                <PropertyValue Property="Value" Path="Product"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <Annotation Term="UI.LineItem" >
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>product}"/>
+                            <PropertyValue Property="Value" Path="Product"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>language}"/>
+                            <PropertyValue Property="Value" Path="Language"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>productDescription}"/>
+                            <PropertyValue Property="Value" Path="ProductDescription"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+
+                <Annotation Term="UI.FieldGroup" Qualifier="Descriptions">
+                    <Record Type="UI.FieldGroupType">
+                        <PropertyValue Property="Data">
+                            <Collection>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>product}"/>
+                                    <PropertyValue Property="Value" Path="Product"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>language}"/>
+                                    <PropertyValue Property="Value" Path="Language"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>productName}"/>
+                                    <PropertyValue Property="Value" Path="ProductDescription"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <Annotation Term="UI.Facets" >
+                    <Collection>
+                        <Record Type="UI.CollectionFacet">
+                            <PropertyValue Property="Facets">
+                                <Collection>
+                                    <Record Type="UI.ReferenceFacet">
+                                        <PropertyValue Property="Label" String="{@i18n>productDetails}"/>
+                                        <PropertyValue Property="Target" AnnotationPath="@UI.FieldGroup#Descriptions"/>
+                                    </Record>
+                                </Collection>
+                            </PropertyValue>
+                        </Record>
                     </Collection>
                 </Annotation>
 
