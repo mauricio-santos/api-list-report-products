@@ -200,6 +200,14 @@
                         <Record Type="UI.ReferenceFacet">
                             <PropertyValue Property="Target" AnnotationPath="to_Description/@UI.LineItem"/>
                         </Record>
+
+                        <Record Type="UI.ReferenceFacet">
+                            <PropertyValue Property="Target" AnnotationPath="to_ProductBasicText/@UI.LineItem"/>
+                        </Record>
+
+                        <Record Type="UI.ReferenceFacet">
+                            <PropertyValue Property="Target" AnnotationPath="to_ProductUnitsOfMeasure/@UI.LineItem"/>
+                        </Record>
                     </Collection>
                 </Annotation>
             </Annotations>
@@ -273,6 +281,176 @@
                                     </Record>
                                 </Collection>
                             </PropertyValue>
+                        </Record>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+
+            <Annotations Target="SAP.A_ProductBasicTextType">
+                
+                <Annotation Term="UI.HeaderInfo" >
+                    <Record Type="UI.HeaderInfoType">
+                        <PropertyValue Property="TypeName" String="{@i18n>productBasicText}"/>
+                        <PropertyValue Property="TypeNamePlural" String="{@i18n>productsBasicText}"/>
+
+                        <PropertyValue Property="Title">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Label" String="{@i18n>product}"/>
+                                <PropertyValue Property="Value" Path="Product"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <Annotation Term="UI.LineItem" >
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>product}"/>
+                            <PropertyValue Property="Value" Path="Product"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>language}"/>
+                            <PropertyValue Property="Value" Path="Language"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>longText}"/>
+                            <PropertyValue Property="Value" Path="LongText"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+
+                <Annotation Term="UI.FieldGroup" Qualifier="BasicTextTypeGroup">
+                    <Record Type="UI.FieldGroupType">
+                        <PropertyValue Property="Data">
+                            <Collection>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>product}"/>
+                                    <PropertyValue Property="Value" Path="Product"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>language}"/>
+                                    <PropertyValue Property="Value" Path="Language"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>longText}"/>
+                                    <PropertyValue Property="Value" Path="LongText"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <Annotation Term="UI.Facets" >
+                    <Collection>
+                        <Record Type="UI.ReferenceFacet">
+                            <PropertyValue Property="Label" String="{@i18n>productBasicText}"/>
+                            <PropertyValue Property="Target" AnnotationPath="@UI.FieldGroup#BasicTextTypeGroup"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+
+            <Annotations Target="SAP.A_ProductUnitsOfMeasureType">
+                
+                <Annotation Term="UI.HeaderInfo" >
+                    <Record Type="UI.HeaderInfoType">
+                        <PropertyValue Property="TypeName" String="{@i18n>unitOfMeasure}"/>
+                        <PropertyValue Property="TypeNamePlural" String="{@i18n>unitsOfMeasurement}"/>
+
+                        <PropertyValue Property="Title">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Value" Path="Product"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <Annotation Term="UI.LineItem" >
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>baseUnit}"/>
+                            <PropertyValue Property="Value" Path="BaseUnit"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>alternativeUnit}"/>
+                            <PropertyValue Property="Value" Path="AlternativeUnit"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>productMeasureUnit}"/>
+                            <PropertyValue Property="Value" Path="ProductMeasurementUnit"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>quantityNumerator}"/>
+                            <PropertyValue Property="Value" Path="QuantityNumerator"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>quantityDenominator}"/>
+                            <PropertyValue Property="Value" Path="QuantityDenominator"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+
+                <Annotation Term="UI.FieldGroup" >
+                    <Record Type="UI.FieldGroupType">
+                        <PropertyValue Property="Data">
+                            <Collection>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>product}"/>
+                                    <PropertyValue Property="Value" Path="Product"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>baseUnit}"/>
+                                    <PropertyValue Property="Value" Path="BaseUnit"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>alternativeUnit}"/>
+                                    <PropertyValue Property="Value" Path="AlternativeUnit"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>productMeasureUnit}"/>
+                                    <PropertyValue Property="Value" Path="ProductMeasurementUnit"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>weightUnit}"/>
+                                    <PropertyValue Property="Value" Path="WeightUnit"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>volumeUnit}"/>
+                                    <PropertyValue Property="Value" Path="VolumeUnit"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>quantityNumerator}"/>
+                                    <PropertyValue Property="Value" Path="QuantityNumerator"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>quantityDenominator}"/>
+                                    <PropertyValue Property="Value" Path="QuantityDenominator"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <Annotation Term="UI.Facets" >
+                    <Collection>
+                        <Record Type="UI.ReferenceFacet">
+                            <PropertyValue Property="Label" String="{@i18n>unitsOfMeasurement}"/>
+                            <PropertyValue Property="Target" AnnotationPath="@UI.FieldGroup"/>
                         </Record>
                     </Collection>
                 </Annotation>
